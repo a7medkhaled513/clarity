@@ -753,7 +753,7 @@ input[type="radio"][name="my-custom-tabs"] {
     background-color: #E3EEFE;
 }
 
-.card-content .golang {
+.card-content .golang-badge {
     background-color: #E7000B;
     color: white;
     width: fit-content;
@@ -780,12 +780,12 @@ input[type="radio"][name="my-custom-tabs"] {
     color: white;
 }
 
-.Net {
+.dotnet {
     background-color: #E1E8FF;
-    padding: ;
+   
 }
 
-.card-content .net {
+.card-content .net-badge {
     background-color: #4F39F6;
     color: white;
     width: fit-content;
@@ -1263,7 +1263,7 @@ p .fa-linkedin {
 }
 
 .project-budget .form-check {
-    width: 240px;
+    width: 208px;
     height: 125px;
     padding: 0 !important;
     margin: 0 !important;
